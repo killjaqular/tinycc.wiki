@@ -18,7 +18,7 @@ The resulting `tcc` executable always uses its Internal Archive System when comp
 make IAS=optional
 ```
 
-The resulting `tcc` executable only uses its Internal Archive System when compiling given source code when given the `-ias` flag when invoking `tcc` to compile source code.
+The resulting `tcc` executable only uses its Internal Archive System when compiling given source code when given the `-ias` flag.
 
 By default, TinyCC searches the host filesystem.
 
