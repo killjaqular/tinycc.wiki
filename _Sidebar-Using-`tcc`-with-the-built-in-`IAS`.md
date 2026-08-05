@@ -22,13 +22,13 @@ The resulting `tcc` executable only uses its Internal Archive System when compil
 
 By default, TinyCC searches the host filesystem.
 
-When invoked with:
+However, when invoked with:
 
 ```bash
-tcc -ias ...
+tcc -ias <...>
 ```
 
-TinyCC instead loads its compiler resources from the embedded `IAS` archive.
+TinyCC instead loads its compiler resources from the embedded `IAS` archive within the `tcc` image on disk.
 
 This mode allows a single binary to function both as a traditional installation and as a portable standalone compiler.
 
